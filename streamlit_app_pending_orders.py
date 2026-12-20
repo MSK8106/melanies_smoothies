@@ -1,6 +1,7 @@
 # Import python packages
 import streamlit as st
 import os
+import snowflake.snowpark._internal
 from snowflake.snowpark.functions import col,when_matched
 
 # Write directly to the app
