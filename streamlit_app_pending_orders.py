@@ -11,11 +11,8 @@ st.write(
 )
 
 cnx=st.connection("snowflake")
-#session = get_active_session()
 session =  cnx.session()
-my_dataframe = session.table("smoothies.public.orders")\
-    .filter(col("order_filled") == 0)\
-    .collect()
+my_dataframe = session.table("smoothies.public.orders").filter(col("order_filled") == 0).collect()
 
 if my_dataframe:
     editable_df = st.data_editor(my_dataframe)
