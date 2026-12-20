@@ -1,8 +1,7 @@
 # Import python packages
 import streamlit as st
 import os
-from snowflake.snowpark.functions import col
-#,when_matched
+from snowflake.snowpark.functions import col,when_matched
 
 # Write directly to the app
 st.title(f":cup_with_straw: Pending Smoothie Orders :cup_with_straw:")
