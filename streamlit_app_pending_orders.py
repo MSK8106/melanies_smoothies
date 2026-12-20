@@ -10,8 +10,8 @@ st.write(
   """
 )
 
-cnx=st.connection("snowflake")
-session =  cnx.session()
+cnxx=st.connection("snowflake")
+session =  cnxx.session()
 my_dataframe = session.table("smoothies.public.orders").filter(col("order_filled") == 0).collect()
 
 if my_dataframe:
