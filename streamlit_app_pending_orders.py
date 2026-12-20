@@ -13,9 +13,9 @@ st.write(
 cnx = st.connection("snowflake")
 session = cnx.session()
 
-my_dataframe1 = session.table("smoothies.public.orders")
+orders_table = session.table("smoothies.public.orders")
 my_dataframe=(
-    my_dataframe1
+    orders_table
     .filter(col("order_filled") == 0)
     .to_pandas()
 )
