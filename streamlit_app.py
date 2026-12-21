@@ -44,4 +44,4 @@ if ingredients_list:
 import requests  
 url = "https://my.smoothiefroot.com/api/fruit/watermelon"
 smoothiefroot_response = requests.get(url)  
-st.text(smoothiefroot_response.jason())
+st.text(smoothiefroot_response.json())
