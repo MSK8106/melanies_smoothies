@@ -42,5 +42,6 @@ if ingredients_list:
         st.success('Your smoothie is ordered,'+name_on_order,icon="✅")
 
 import requests  
-smoothiefroot_response = requests.get("[https://my.smoothiefroot.com/api/fruit/watermelon](https://my.smoothiefroot.com/api/fruit/watermelon)")  
+url = "https://my.smoothiefroot.com/api/fruit/watermelon"
+smoothiefroot_response = requests.get(url)  
 st.text(smoothiefroot_response)
