@@ -40,3 +40,7 @@ if ingredients_list:
         session.sql(my_insert_statement).collect()
         
         st.success('Your smoothie is ordered,'+name_on_order,icon="✅")
+
+import requests  
+smoothiefroot_response = requests.get("[https://my.smoothiefroot.com/api/fruit/watermelon](https://my.smoothiefroot.com/api/fruit/watermelon)")  
+st.text(smoothiefroot_response)
